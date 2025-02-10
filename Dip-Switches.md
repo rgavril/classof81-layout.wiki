@@ -16,7 +16,7 @@ Definition files are located within the class of 81 layout folder, in this locat
 /modules/fbneo-dipswitches/<romname>.nut
 ```
 
-## Create DIP Switch Definition
+## Create DIP Switch Definitions
 ### Format
 You can look over the existing files to get an idea of the format. It's a json like file but it has the word *return* at the beginning of it, check out how it looks for [mspacman](https://github.com/rgavril/classof81-layout/blob/main/modules/fbneo-dipswitches/mspacman.nut).
 
