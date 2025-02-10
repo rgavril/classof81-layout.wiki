@@ -16,3 +16,9 @@ Fill it with your RetroAchievements WEB API Key. You cand find it on the RetroAc
 Displays -> Your Display Name -> Layout Options -> Retro Achievements User
 ```
 Fill it with your RetroAchievements username.
+
+## Configure RetroArch
+In order to earn achievements you need to fill in your RetroAchievements username in password in RetroArch. All the achievement setting are found in RetroArch here:
+```
+Settings -> Achievements
+```
