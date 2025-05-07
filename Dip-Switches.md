@@ -1,34 +1,27 @@
 # DIP Switches
-In order for the layout to be able configure DIP Switches, it will modify your Final Burn Neo config file. 
+In order to read and write dip switches, the layout script will modify your _FinalBurn Neo_ config file. It will need to know where the config file is located and have write access to it.
 
 ## FBNeo Config File Option
-There is a specific Layout Option where you need to specify the full path to your fbneo config file. In order to access it, hit 'TAB' in attract mode to open the Config menu and go to:
+To specify the location of the _FinalBurn Neo_ config file, you need to modify a _Layout Option_ in _AttractMode_. After enabling the theme, hit _TAB_ to open the _Config_ options and go to:
 
 ```
 Displays -> Your Display Name -> Layout Options -> FB Neo Config File
 ```
 
-## DIP Switch Definitions
-Each game needs a *DIP Switch Definition* file that specify it's dip switches and valid values. There are a limited number of games that I play and have defined templates for them. If your favorite game is not in my list, it's not very hard to create a new definition.
+## DIP Switch Templates
+Games require a template file that lists the dip switch names and possible values. Templates are created for limited number of games, the ones I was interested in. For other games, it's easy to create a new template.
 
-Definition files are located within the class of 81 layout folder, in this location:
+DIP Switch Template files are located within the theme layout folder, in this location:
 ```
 /modules/fbneo-dipswitches/<romname>.nut
 ```
 
-## Create DIP Switch Definitions
-### Format
-You can look over the existing files to get an idea of the format. It's a json like file but it has the word *return* at the beginning of it, check out how it looks for [mspacman](https://github.com/rgavril/classof81-layout/blob/main/modules/fbneo-dipswitches/mspacman.nut).
+## Creating DIP Switch Templates
+You can look over the existing files to get an idea of the format. It's a JSON like file but it has the word *return* at the beginning of it. Here is an example for [mspacman](https://github.com/rgavril/classof81-layout/blob/main/modules/fbneo-dipswitches/mspacman.nut).
 
-### Templates
-If you want to build a file for your game, you don't need to start from zero. I've created some templates based on mame.xml that you can use for a starting point. You can find them in the git repository in the [helpers/dipswitches/templates](https://github.com/rgavril/classof81-layout/tree/main/helpers/dipswitches/templates) folder.
+There are some [auto generated templates](https://github.com/rgavril/classof81-layout/tree/main/helpers/dipswitches/templates), based on _mame.xml_, that you can use as a starting point. Download the one you're interested in, place it in the DIP Switch Template folder and modify it.
 
-Download the template on you computer and place it in the */modules/fbneo-dipswitches/* and modify it to match fbneo dipswitches.
-
-### Names and Values
-You can find out the name and value of FBNeo dip switches by running you game in Retroarch and going to :
+The auto generated templates contain names and values that are extracted from _MAME_ and they don't always match the names and values used by _FinalBurn Neo_. You can find out the exact names and values used by _FinalBurn Neo_ by running you game in _RetroArch_ and going to:
 ```
 Quick Menu -> Core Options -> DIP Switches
 ```
-
-Check the names and options from there and modify the template to match them exactly.
