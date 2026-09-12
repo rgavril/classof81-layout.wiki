@@ -1,22 +1,27 @@
-# Retro Achievements
 
-First of all you need a [RetroAchievements.org](https://retroachievements.org/) account, if you don't have one, go ahead and create it.
+You need a free account from  [RetroAchievements.org](https://retroachievements.org/)  to use this feature.
 
-##  Configure Theme
-There are two Layout Options that you need to modify in Attract Mode in order for the theme to be able to retrieve your achievements:
+### 1. Configure the Theme
 
-```
-Displays -> Your Display Name -> Layout Options -> Retro Achievements Key
-```
-Fill it with your RetroAchievements WEB API Key. You cand find it on the RetroAchievements website on the [Settings](https://retroachievements.org/settings) page.
+Set these mandatory options in Attract Mode so the layout can fetch your data:
 
-```
-Displays -> Your Display Name -> Layout Options -> Retro Achievements User
-```
-Fill it with your RetroAchievements username.
+1.  Press  **TAB**  to open the menu.
+    
+2.  Navigate to:  **Displays -> [Your Display Name] -> Layout Options**
+    
+3.  Update the following settings:
+    
+    -   **Retro Achievements Key**: Enter your Web API key (found on your RetroAchievements Settings page).
+        
+    -   **Retro Achievements User**: Enter your RetroAchievements username.
+        
 
-## Configure RetroArch
-In order to earn achievements you need to fill in your RetroAchievements username and password in RetroArch. All the achievement setting are found in RetroArch here:
-```
-Settings -> Achievements
-```
+### 2. Configure RetroArch
+
+To track and earn achievements while playing, log into your account inside RetroArch:
+
+1.  Open RetroArch.
+    
+2.  Navigate to:  **Settings -> Achievements**
+    
+3.  Enter your RetroAchievements username and password.
