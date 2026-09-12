@@ -1,14 +1,15 @@
-# Game Versions
-A ROM clone is a variant of a parent ROM with differences like region, hardware, or updates. For example *mspacmnf.zip* (mspacan speedup hack) is a clone of *mspacan.zip*.
 
-## Configure Attract Mode to Group Clones
+A ROM clone is a variant of a parent ROM (e.g., regional releases, hardware revisions, or speedup hacks like  _mspacmnf.zip_  for  _mspacman.zip_).
 
-By default Attract Mode will displays rom clones in the main game list. 
+### Group Clones in Attract Mode
 
-The layout will give you the ability to select the rom version you want to run from within the game config menu. In order for that to work you must tell Attract Mode to hide the clones from the game list.
+By default, Attract Mode lists clones alongside main games. To select versions inside the game configuration menu instead, hide clones from the primary list:
 
-```
-Configure -> General -> Group Clones : Yes
-```
+1.  Press  **TAB**  to open the menu.
+    
+2.  Navigate to:  **Configure -> General -> Group Clones**
+    
+3.  Set the value to  **Yes**.
+    
 
-NOTE : Make sure you have the parent roms for your games. For example *pacman.zip* (Pac Man - Midway) is actually a clone of *puckman.zip* (Puck Man - Japan).
+_Ensure parent ROMs are present in your ROM set (e.g., Pac-Man requires  `puckman.zip`  as its parent)._
